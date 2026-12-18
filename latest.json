@@ -1,0 +1,11 @@
+{
+  "appId": "ru.sah.agruskhim",
+  "versionCode": 10,
+  "versionName": "10.0.0",
+  "minimumVersionCode": 10,
+  "apkUrl": "https://github.com/MpaZoTa007/agh-app-updates/releases/latest/download/agruskhim.apk",
+  "releaseNotes": "Начальная версия канала обновлений. Следующее обновление будет опубликовано после настройки постоянной подписи APK.",
+  "uiVersion": 0,
+  "uiPackageUrl": null,
+  "uiSha256": null
+}
