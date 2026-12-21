@@ -1,12 +1,12 @@
 {
   "appId": "ru.sah.agruskhim",
-  "versionCode": 24,
-  "versionName": "10.0.14",
+  "versionCode": 25,
+  "versionName": "10.0.15",
   "minimumVersionCode": 10,
   "apkUrl": "https://github.com/MpaZoTa007/agh-app-updates/releases/latest/download/agruskhim.apk",
-  "apkSha256": "b3a60391af9bee5131f9b70109a79baabe8c1e27b23a5b739cec113e5569d1f7",
-  "releaseNotes": "АГРУСХИМ 10.0.14",
-  "uiVersion": 24,
+  "apkSha256": "6eb94bb0bb3e71e465a3c2783fdf3a5b7058573c507e65c7e5baae1a64302df4",
+  "releaseNotes": "АГРУСХИМ 10.0.15",
+  "uiVersion": 25,
   "uiPackageUrl": "https://github.com/MpaZoTa007/agh-app-updates/releases/latest/download/agruskhim-ui.zip",
-  "uiSha256": "a66d7af7f87f1205e8348df5339710ada84c1da40cb15fd45006808117a43ca5"
+  "uiSha256": "5986b784fc1e0fec8077ff154cc8325a13b4fbb19217826f871bbb10f7291d8c"
 }
