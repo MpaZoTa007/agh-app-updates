@@ -1,0 +1,14 @@
+{
+  "backupCreatedAt": "2026-12-21",
+  "repository": "MpaZoTa007/agh",
+  "sourceBranch": "backup/pre-sticker-orientation-2026-12-21",
+  "sourceCommit": "39e4e067d3d7568a9a89223e8d8804db40cad0c5",
+  "appVersion": "10.0.12",
+  "versionCode": 22,
+  "apkReleaseRepository": "MpaZoTa007/agh-app-updates",
+  "apkReleaseTag": "v10.0.12",
+  "apkUrl": "https://github.com/MpaZoTa007/agh-app-updates/releases/download/v10.0.12/agruskhim.apk",
+  "apkSha256": "c2102981f7f1642c71359dc463035bb960045dcb3a56a8139a46904762aa608f",
+  "apkSizeBytes": 54382596,
+  "rollbackNote": "To install rollback APK over a newer version, rebuild this source snapshot with a versionCode higher than the installed app and sign with the same release key. Installing the original v10.0.12 APK over a newer version would be blocked by Android version downgrade protection."
+}
