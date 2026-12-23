@@ -4,9 +4,9 @@
   "versionName": "10.0.19",
   "minimumVersionCode": 10,
   "apkUrl": "https://github.com/MpaZoTa007/agh-app-updates/releases/latest/download/agruskhim.apk",
-  "apkSha256": "a6be3a0ee41220048025fc81659ac30a0e1032d176f4fd39d14b432e83959e4a",
+  "apkSha256": "0fd9a42ad566c5e7fa1e36f346f5f331731b022c3e6126d9c1a9425006a37b8a",
   "releaseNotes": "АГРУСХИМ 10.0.19",
-  "uiVersion": 38,
+  "uiVersion": 39,
   "uiPackageUrl": "https://github.com/MpaZoTa007/agh-app-updates/releases/latest/download/agruskhim-ui.zip",
-  "uiSha256": "ba907bcebce4a32d1dc6105cd9ed37b735d7f08730468b28533c72555fc9e674"
+  "uiSha256": "c9cd8c4ab2009b21fa4a8fc3ec72f7daebd6c5c57c9665f991058e6ad85e2580"
 }
